@@ -1,11 +1,14 @@
 {
   "name": "github-scripts",
   "version": "1.0.0",
-  "description": "",
+  "description": "Testing out scripts in Github",
   "main": "index.js",
   "bin": {
-    "github-scripts": "dist/index.js"
+    "github-scripts": "src/index.ts"
   },
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc",
@@ -16,8 +19,10 @@
   "license": "ISC",
   "type": "module",
   "devDependencies": {
-    "@faker-js/faker": "^10.1.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0"
   }
 }
