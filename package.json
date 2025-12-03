@@ -3,18 +3,21 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "bin": {
+    "github-scripts": "dist/index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc"
+    "build": "tsc",
+    "start": "tsx src/index.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
-    "@faker-js/faker": "^10.1.0"
-  },
-  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   }
 }
