@@ -15,3 +15,6 @@ while (again) {
 
 console.log(chalk.cyan.bold('\n👋 Goodbye!\n'));
 
+// get url and token,
+// get all policies, allow user to select one.
+// Add all collections to this policy

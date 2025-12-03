@@ -4,7 +4,8 @@
   "description": "Testing out scripts in Github",
   "main": "index.js",
   "bin": {
-    "github-scripts": "src/index.ts"
+    "github-scripts": "src/index.ts",
+    "script-one": "src/scripts/script-one.ts"
   },
   "files": [
     "dist"
