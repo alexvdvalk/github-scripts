@@ -1,13 +1,14 @@
 #!/usr/bin/env -S npx tsx
 
-import { faker } from '@faker-js/faker';
-import axios from 'axios';
+import { input, confirm } from '@inquirer/prompts';
 
-console.log("HELLO", faker.person.fullName());
+let again = true;
 
-const load = async () => {
-    const response = await axios.get('https://jsonplaceholder.typicode.com/posts');
-    console.log(response.data);
+while (again) {
+    const name = await input({ message: 'What is your name?' });
+    console.log(`Hello, ${name}!`);
+    again = await confirm({ message: 'Would you like to try again?' });
 }
 
-await load();
+console.log('Goodbye!');
+
