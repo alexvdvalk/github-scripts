@@ -9,7 +9,7 @@ let again = true;
 
 while (again) {
     const name = await input({ message: chalk.yellow('What is your name?') });
-    console.log(chalk.green.bold(`\n✨ Hello, ${chalk.magenta(name)}! ✨\n`));
+    console.log(chalk.green.bold(`\n✨ Hello!!!, ${chalk.magenta(name)}! ✨\n`));
     again = await confirm({ message: chalk.yellow('Would you like to try again?') });
 }
 
